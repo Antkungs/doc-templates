@@ -1,0 +1,96 @@
+*{box-sizing:border-box;margin:0;padding:0;}
+:root{--bg:#f4f5f8;--ink:#22252b;--muted:#6b7280;--line:#e3e6ec;--gold:#806000;--navy:#1f3864;}
+body{font-family:"Sarabun",-apple-system,"Segoe UI",sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;}
+.ic{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none;vertical-align:-3px;}
+.ic-lg{width:24px;height:24px;}
+.ic-s{width:15px;height:15px;}
+code{background:#00000010;padding:1px 6px;border-radius:5px;font-size:.9em;}
+
+.topbar{background:#fff;border-bottom:1px solid var(--line);padding:16px 24px;}
+.brand{display:flex;align-items:center;gap:14px;max-width:1000px;margin:0 auto;}
+.brand-mark{width:46px;height:46px;display:grid;place-items:center;border-radius:12px;background:linear-gradient(135deg,var(--gold),#b8892b);color:#fff;}
+.brand h1{font-size:20px;}
+.brand p{font-size:13px;color:var(--muted);}
+
+.wrap{max-width:1000px;margin:0 auto;padding:28px 24px 60px;}
+.lead{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 18px;font-size:14.5px;color:#444;margin-bottom:26px;}
+.lead b{color:var(--gold);}
+
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:22px;}
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column;transition:.18s;}
+.card:hover{transform:translateY(-3px);box-shadow:0 16px 40px #0001;}
+
+/* thumbnail mock */
+.thumb{height:190px;display:grid;place-items:center;padding:22px;}
+.thumb-manual{background:linear-gradient(135deg,#fff7e6,#f3e6c8);}
+.thumb-soft{background:linear-gradient(135deg,#eaf1fb,#d7e3f5);}
+.pg{width:150px;height:100%;background:#fff;box-shadow:0 8px 24px #0002;border-radius:3px;padding:14px 12px;}
+.ph-title{font-size:11px;font-weight:700;text-align:center;color:var(--gold);margin-bottom:12px;}
+.ph-title.navy{color:var(--navy);}
+.ph-h{height:6px;border-radius:2px;margin:9px 0 5px;width:60%;}
+.ph-h.gold{background:var(--gold);}
+.ph-h.navy{background:var(--navy);}
+.ph-l{height:4px;background:#d5d8de;border-radius:2px;margin:3px 0;}
+.ph-l.short{width:70%;}
+.ph-tbl{height:34px;border:1px solid #c9ccd3;border-radius:2px;margin-top:6px;background:repeating-linear-gradient(#fff 0 7px,#eef0f3 7px 8px);}
+
+.card-body{padding:18px 20px 20px;display:flex;flex-direction:column;gap:8px;flex:1;}
+.tag{align-self:flex-start;font-size:11.5px;font-weight:600;color:var(--gold);background:#8060001a;padding:3px 10px;border-radius:20px;}
+.tag-navy{color:var(--navy);background:#1f38641a;}
+.card h2{font-size:17px;}
+.desc{font-size:13.5px;color:var(--muted);}
+.feats{list-style:none;display:flex;flex-direction:column;gap:5px;margin:6px 0 4px;}
+.feats li{font-size:12.8px;color:#3a3f47;display:flex;gap:7px;align-items:flex-start;}
+.feats .ic-s{color:#2e9e5b;margin-top:2px;}
+.btn{margin-top:auto;display:inline-flex;align-items:center;justify-content:center;gap:8px;background:linear-gradient(135deg,var(--gold),#b8892b);color:#fff;text-decoration:none;padding:11px 16px;border-radius:10px;font-weight:700;font-size:14.5px;transition:.15s;}
+.card:nth-child(2) .btn{background:linear-gradient(135deg,var(--navy),#2e74b5);}
+.btn:hover{filter:brightness(1.06);}
+
+.foot{margin-top:28px;font-size:12.5px;color:var(--muted);text-align:center;}
+
+@media (max-width:760px){.grid{grid-template-columns:1fr;}}
+
+/* ---- style guide (พับได้) ---- */
+.guide{margin:4px 0 2px;border:1px solid var(--line);border-radius:10px;overflow:hidden;}
+.guide summary{cursor:pointer;list-style:none;padding:10px 12px;font-size:12.8px;font-weight:700;color:#444;background:#faf9f7;display:flex;align-items:center;gap:7px;}
+.guide summary::-webkit-details-marker{display:none;}
+.guide summary:hover{color:var(--gold);}
+.guide[open] summary{border-bottom:1px solid var(--line);}
+.guide-body{padding:6px 12px 10px;}
+.g-row{display:grid;grid-template-columns:130px 1fr;gap:10px;align-items:center;padding:7px 0;border-bottom:1px dashed #eceef2;}
+.g-row:last-child{border-bottom:none;}
+.g-info b{font-size:11.5px;display:block;color:#222;font-family:"Consolas",monospace;}
+.g-info span{font-size:10.8px;color:var(--muted);}
+.g-info u{color:var(--gold);}
+.g-ex{background:#fff;border:1px solid #edeff3;border-radius:6px;padding:6px 10px;overflow:hidden;}
+
+/* ตัวอย่างเรนเดอร์ — Manual (TH Sarabun New ≈ Sarabun, ทอง) */
+.ex-manual{font-family:"Sarabun",sans-serif;}
+.ex-docheader{color:#806000;font-weight:700;font-size:19px;}
+.ex-title-x{color:#806000;font-weight:700;font-size:16px;}
+.ex-title-xx{color:#111;font-weight:400;font-size:16px;}
+.ex-content{color:#111;font-size:16px;}
+.ex-exam{color:#595959;font-size:15px;padding-left:14px;display:inline-block;}
+.ex-topic{color:#806000;font-weight:700;font-size:18px;letter-spacing:.5px;}
+
+/* ตัวอย่างเรนเดอร์ — Software (Tahoma, น้ำเงิน) */
+.ex-soft{font-family:"Tahoma",sans-serif;}
+.ex-title{color:#1f3864;font-weight:700;font-size:22px;}
+.ex-h1{color:#1f3864;font-weight:700;font-size:19px;}
+.ex-h2{color:#2e74b5;font-weight:700;font-size:16px;}
+.ex-h3{color:#111;font-weight:700;font-size:15px;}
+.ex-normal{color:#111;font-size:15px;}
+
+/* ---- color picker ---- */
+.colors{margin:4px 0 2px;}
+.colors-label{font-size:12px;color:var(--muted);display:block;margin-bottom:6px;}
+.csw-row{display:flex;gap:9px;}
+.csw{width:26px;height:26px;border-radius:50%;border:2px solid #fff;box-shadow:0 0 0 1px var(--line);cursor:pointer;transition:.12s;padding:0;}
+.csw:hover{transform:scale(1.12);}
+.csw.active{box-shadow:0 0 0 2px #333;transform:scale(1.1);}
+
+/* ---- custom color swatch (RGB) ---- */
+.csw-custom{position:relative;display:grid;place-items:center;background:conic-gradient(from 0deg,#f44,#fd0,#4c4,#2cd,#46f,#b4f,#f44);color:#fff;font-weight:800;font-size:15px;overflow:hidden;padding:0;}
+.csw-custom input[type=color]{position:absolute;inset:-4px;opacity:0;cursor:pointer;width:130%;height:130%;}
+.csw-custom span{text-shadow:0 0 3px #0009;pointer-events:none;}
+#manual-dl{border:none;cursor:pointer;}
