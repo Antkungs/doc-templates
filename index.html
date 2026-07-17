@@ -76,45 +76,26 @@
       </article>
 
       <!-- ===== Meeting Minutes ===== -->
-      <article class="card swappable" data-base="templates/Meeting_Template_base.docx">
+      <article class="card">
         <div class="thumb thumb-meeting" aria-hidden="true">
           <div class="pg">
-            <div class="ph-title theme-c" style="text-align:center">รายงานการประชุม</div>
-            <div class="ph-l" style="width:80%;margin:2px auto"></div>
-            <div class="ph-h theme-bg" style="width:100%;margin-top:8px"></div>
+            <div class="ph-title" style="text-align:center;color:#333">รายงานการประชุม</div>
+            <div class="ph-l" style="width:72%;margin:2px auto"></div>
+            <div class="ph-l" style="width:60%;margin:2px auto 8px"></div>
+            <div class="ph-tbl2"><span></span><span></span></div>
             <div class="ph-tbl2"><span></span><span></span></div>
           </div>
         </div>
         <div class="card-body">
-          <span class="tag">TH Sarabun New · ประชุม</span>
+          <span class="tag tag-plain">TH Sarabun New · ประชุม</span>
           <h2>เทมเพลตรายงานการประชุม (Meeting Minutes)</h2>
-          <p class="desc">สรุปประชุม — หัวเรื่อง · ผู้เข้าร่วม · ระเบียบวาระ · มติ · Action Items</p>
+          <p class="desc">ล้อเอกสารประชุมมาตรฐาน — เรียบ ดำล้วน ตารางไร้เส้น</p>
           <ul class="feats">
-            <li><svg class="ic ic-s"><use href="#i-check"/></svg> หัวเรื่อง (โครงการ/ครั้งที่/วันเวลา/สถานที่) + ผู้บันทึก/ผู้ตรวจ</li>
-            <li><svg class="ic ic-s"><use href="#i-check"/></svg> ตารางผู้เข้าร่วม + ตารางระเบียบวาระ (วาระ/รายละเอียด/มติ)</li>
-            <li><svg class="ic ic-s"><use href="#i-check"/></svg> ตาราง Action Items (งาน/ผู้รับผิดชอบ/กำหนดเสร็จ) + เลขหน้า</li>
+            <li><svg class="ic ic-s"><use href="#i-check"/></svg> หัวเรื่อง (โครงการ/ครั้งที่/วันเวลา/สถานที่) กลางหน้า ตัวหนา</li>
+            <li><svg class="ic ic-s"><use href="#i-check"/></svg> รายชื่อผู้เข้าร่วม + ผู้บันทึก / ผู้ตรวจบันทึก</li>
+            <li><svg class="ic ic-s"><use href="#i-check"/></svg> ตารางระเบียบวาระ <b>ไร้เส้น</b> (วาระ/รายละเอียด/มติ) + เลขหน้า</li>
           </ul>
-          <details class="guide">
-            <summary><svg class="ic ic-s"><use href="#i-list"/></svg> Style Guide — หน้าตาแต่ละส่วน</summary>
-            <div class="guide-body ex-manual">
-              <div class="g-row"><div class="g-info"><b>หัวเรื่อง</b><span>กลางหน้า ตัวหนา สีธีม</span></div><div class="g-ex"><span class="ex-topic theme-c" style="font-size:19px">รายงานการประชุมโครงการ …</span></div></div>
-              <div class="g-row"><div class="g-info"><b>หัวข้อส่วน</b><span>ผู้เข้าร่วม / ระเบียบวาระ</span></div><div class="g-ex"><span class="ex-title-x theme-c">ระเบียบวาระการประชุม</span></div></div>
-              <div class="g-row"><div class="g-info"><b>หัวตาราง</b><span>พื้นสีธีม ตัวหนาขาว</span></div><div class="g-ex"><span class="ex-thead theme-bg">หัวข้อ / วาระ</span></div></div>
-              <div class="g-row"><div class="g-info"><b>เนื้อหา</b><span>รายละเอียด / มติ</span></div><div class="g-ex"><span class="ex-content">มติที่ประชุม: รับทราบ…</span></div></div>
-            </div>
-          </details>
-          <div class="colors">
-            <span class="colors-label">เลือกสีธีมก่อนโหลด:</span>
-            <div class="csw-row">
-              <button class="csw active" data-hex="806000" data-name="ทอง" style="background:#806000" title="ทอง"></button>
-              <button class="csw" data-hex="1F3864" data-name="น้ำเงิน" style="background:#1F3864" title="น้ำเงิน"></button>
-              <button class="csw" data-hex="2E6B2E" data-name="เขียว" style="background:#2E6B2E" title="เขียว"></button>
-              <button class="csw" data-hex="8A1414" data-name="แดงเลือดหมู" style="background:#8A1414" title="แดงเลือดหมู"></button>
-              <button class="csw" data-hex="0F6E6E" data-name="เขียวหมึก" style="background:#0F6E6E" title="เขียวหมึก"></button>
-              <label class="csw csw-custom" title="เลือกสีเอง (RGB)"><input type="color" class="theme-input" value="#806000" /><span>+</span></label>
-            </div>
-          </div>
-          <button class="btn dl"><svg class="ic"><use href="#i-download"/></svg> <span class="dl-label">ดาวน์โหลด .docx</span></button>
+          <a class="btn btn-plain" href="templates/Meeting_Template.docx" download><svg class="ic"><use href="#i-download"/></svg> ดาวน์โหลด .docx</a>
         </div>
       </article>
 
@@ -136,7 +117,7 @@
             <li><svg class="ic ic-s"><use href="#i-check"/></svg> 7 หมวด: บทนำ · ภาพรวม · ติดตั้ง · โครงสร้าง · การใช้งาน · Deploy · Changelog</li>
             <li><svg class="ic ic-s"><use href="#i-check"/></svg> Heading style จริง + สารบัญ + เลขรูป/ตารางอัตโนมัติ</li>
           </ul>
-          <a class="btn" href="templates/Software_Doc_Template.docx" download><svg class="ic"><use href="#i-download"/></svg> ดาวน์โหลด .docx</a>
+          <a class="btn btn-navy" href="templates/Software_Doc_Template.docx" download><svg class="ic"><use href="#i-download"/></svg> ดาวน์โหลด .docx</a>
         </div>
       </article>
     </div>

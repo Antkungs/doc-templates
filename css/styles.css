@@ -43,7 +43,7 @@ code{background:#00000010;padding:1px 6px;border-radius:5px;font-size:.9em;}
 .feats li{font-size:12.8px;color:#3a3f47;display:flex;gap:7px;align-items:flex-start;}
 .feats .ic-s{color:#2e9e5b;margin-top:2px;}
 .btn{margin-top:auto;display:inline-flex;align-items:center;justify-content:center;gap:8px;background:linear-gradient(135deg,var(--gold),#b8892b);color:#fff;text-decoration:none;padding:11px 16px;border-radius:10px;font-weight:700;font-size:14.5px;transition:.15s;}
-.card:nth-child(2) .btn{background:linear-gradient(135deg,var(--navy),#2e74b5);}
+.btn-navy{background:linear-gradient(135deg,var(--navy),#2e74b5);}
 .btn:hover{filter:brightness(1.06);}
 
 .foot{margin-top:28px;font-size:12.5px;color:var(--muted);text-align:center;}
@@ -101,3 +101,7 @@ code{background:#00000010;padding:1px 6px;border-radius:5px;font-size:.9em;}
 .ph-tbl2{display:grid;grid-template-columns:1fr 1.6fr;gap:3px;margin-top:6px;}
 .ph-tbl2 span{height:22px;border:1px solid #d5d8de;border-radius:2px;background:#fff;}
 .ex-thead{color:#fff;font-weight:700;font-size:14px;padding:3px 12px;border-radius:4px;display:inline-block;background:#806000;}
+
+/* ---- plain (non-swappable) card buttons ---- */
+.btn-plain{background:linear-gradient(135deg,#455a64,#78909c);}
+.tag-plain{color:#546e7a;background:#546e7a1a;}
