@@ -10,7 +10,6 @@
   <link rel="stylesheet" href="css/styles.css" />
 </head>
 <body>
-  <!-- icon sprite -->
   <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
     <symbol id="i-doc" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M16 13H8M16 17H8M10 9H8"/></symbol>
     <symbol id="i-download" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="M7 10l5 5 5-5"/><path d="M12 15V3"/></symbol>
@@ -23,57 +22,99 @@
       <span class="brand-mark"><svg class="ic ic-lg"><use href="#i-doc"/></svg></span>
       <div>
         <h1>คลังเทมเพลตเอกสาร</h1>
-        <p>เลือกแบบ → ดาวน์โหลด → เปิดใน Word แล้วเติมเนื้อหา</p>
+        <p>เลือกแบบ → เลือกสี → ดาวน์โหลด → เปิดใน Word เติมเนื้อหา</p>
       </div>
     </div>
   </header>
 
   <main class="wrap">
     <p class="lead">เทมเพลตพร้อมใช้ — วางโครง style, สารบัญ และเลขรูป/ตารางอัตโนมัติมาให้แล้ว
-      เปิดใน Word เติมเนื้อหา แล้วกด <b>Ctrl+A → F9</b> เพื่ออัปเดตสารบัญ/เลขทั้งหมด</p>
+      เปิดใน Word เติมเนื้อหา แล้วกด <b>Ctrl+A → F9</b> (Mac: <b>Cmd+A → Fn+F9</b>) เพื่ออัปเดตสารบัญ/เลขทั้งหมด</p>
 
     <div class="grid">
       <!-- ===== Manual ===== -->
-      <article class="card" id="manual-card">
+      <article class="card swappable" data-base="templates/Manual_Template_base.docx">
         <div class="thumb thumb-manual" aria-hidden="true">
           <div class="pg">
-            <div class="ph-title">คู่มือการใช้งานระบบ</div>
-            <div class="ph-h gold"></div><div class="ph-l"></div><div class="ph-l short"></div>
-            <div class="ph-h gold"></div><div class="ph-l"></div><div class="ph-l"></div>
+            <div class="ph-title theme-c">คู่มือการใช้งานระบบ</div>
+            <div class="ph-h theme-bg"></div><div class="ph-l"></div><div class="ph-l short"></div>
+            <div class="ph-h theme-bg"></div><div class="ph-l"></div><div class="ph-l"></div>
           </div>
         </div>
         <div class="card-body">
-          <span class="tag" id="manual-tag">TH Sarabun New · โทนทอง</span>
+          <span class="tag">TH Sarabun New · คู่มือ</span>
           <h2>เทมเพลตคู่มือการใช้งาน (User Manual)</h2>
           <p class="desc">สำหรับคู่มือระบบ/โปรแกรม ล้อสไตล์เอกสารมาตรฐาน แตกครบ 8 บทพร้อมใช้</p>
           <ul class="feats">
             <li><svg class="ic ic-s"><use href="#i-check"/></svg> หน้าปก + ประวัติการแก้ไข + สารบัญ 3 ชุด</li>
-            <li><svg class="ic ic-s"><use href="#i-check"/></svg> บท 1–8: บทนำ · ภาพรวม · เริ่มต้นใช้งาน · คู่มือ · รายงาน · สิทธิ์ · FAQ · ภาคผนวก</li>
-            <li><svg class="ic ic-s"><use href="#i-check"/></svg> เลขหัวข้อ/รูป/ตาราง + สารบัญ อัตโนมัติ</li>
+            <li><svg class="ic ic-s"><use href="#i-check"/></svg> บท 1–8: บทนำ · ภาพรวม · เริ่มต้น · คู่มือ · รายงาน · สิทธิ์ · FAQ · ภาคผนวก</li>
+            <li><svg class="ic ic-s"><use href="#i-check"/></svg> เลขหัวข้อ + รูป/ตารางผูกบท (2.1, 3.1) + สารบัญ อัตโนมัติ</li>
           </ul>
           <details class="guide">
-            <summary><svg class="ic ic-s"><use href="#i-list"/></svg> Style Guide — style ไหนใช้ทำอะไร (คลิกดู)</summary>
+            <summary><svg class="ic ic-s"><use href="#i-list"/></svg> Style Guide — style ไหนใช้ทำอะไร</summary>
             <div class="guide-body ex-manual">
-              <div class="g-row"><div class="g-info"><b>Doc Header</b><span>บทใหญ่ — เลข 1, 2, 3 อัตโนมัติ</span></div><div class="g-ex"><span class="ex-docheader">1. บทนำ (Introduction)</span></div></div>
-              <div class="g-row"><div class="g-info"><b>Doc Title.x</b><span>หัวข้อย่อย — 1.1, 1.2 อัตโนมัติ</span></div><div class="g-ex"><span class="ex-title-x">1.1 วัตถุประสงค์ของเอกสาร</span></div></div>
-              <div class="g-row"><div class="g-info"><b>Doc Title.x.x</b><span>ย่อยลงไป — 1.1.1 อัตโนมัติ</span></div><div class="g-ex"><span class="ex-title-xx">1.1.1 รายละเอียดหัวข้อย่อย</span></div></div>
-              <div class="g-row"><div class="g-info"><b>Title.x content</b><span>เนื้อหาปกติ</span></div><div class="g-ex"><span class="ex-content">ระบบนี้ออกแบบมาเพื่อช่วยจัดการ…</span></div></div>
-              <div class="g-row"><div class="g-info"><b>Title exam</b><span>โน้ต / ตัวอย่าง (เยื้อง สีเทา)</span></div><div class="g-ex"><span class="ex-exam">หมายเหตุ: หากกรอกไม่ถูกต้อง ระบบจะแจ้งเตือน…</span></div></div>
-              <div class="g-row"><div class="g-info"><b>Doc Review Topic</b><span>หัวข้อ<u>ไม่นับเลข</u> (สารบัญ / ประวัติแก้ไข)</span></div><div class="g-ex"><span class="ex-topic">TABLE OF CONTENTS</span></div></div>
+              <div class="g-row"><div class="g-info"><b>Doc Header</b><span>บทใหญ่ — 1, 2, 3 อัตโนมัติ</span></div><div class="g-ex"><span class="ex-docheader theme-c">1. บทนำ (Introduction)</span></div></div>
+              <div class="g-row"><div class="g-info"><b>Doc Title.x</b><span>หัวข้อย่อย — 1.1 อัตโนมัติ</span></div><div class="g-ex"><span class="ex-title-x theme-c">1.1 วัตถุประสงค์</span></div></div>
+              <div class="g-row"><div class="g-info"><b>Doc Title.x.x</b><span>ย่อยลงไป — 1.1.1</span></div><div class="g-ex"><span class="ex-title-xx">1.1.1 รายละเอียด</span></div></div>
+              <div class="g-row"><div class="g-info"><b>Title.x content</b><span>เนื้อหาปกติ</span></div><div class="g-ex"><span class="ex-content">ระบบนี้ออกแบบมาเพื่อ…</span></div></div>
+              <div class="g-row"><div class="g-info"><b>Title exam</b><span>โน้ต / ตัวอย่าง</span></div><div class="g-ex"><span class="ex-exam">หมายเหตุ: หากกรอกไม่ถูกต้อง…</span></div></div>
             </div>
           </details>
           <div class="colors">
             <span class="colors-label">เลือกสีธีมก่อนโหลด:</span>
             <div class="csw-row">
-              <button class="csw active" data-slug="gold" data-hex="806000" data-name="ทอง" style="background:#806000" title="ทอง" aria-label="ทอง"></button>
-              <button class="csw" data-slug="navy" data-hex="1F3864" data-name="น้ำเงิน" style="background:#1F3864" title="น้ำเงิน" aria-label="น้ำเงิน"></button>
-              <button class="csw" data-slug="green" data-hex="2E6B2E" data-name="เขียว" style="background:#2E6B2E" title="เขียว" aria-label="เขียว"></button>
-              <button class="csw" data-slug="maroon" data-hex="8A1414" data-name="แดงเลือดหมู" style="background:#8A1414" title="แดงเลือดหมู" aria-label="แดงเลือดหมู"></button>
-              <button class="csw" data-slug="teal" data-hex="0F6E6E" data-name="เขียวหมึก" style="background:#0F6E6E" title="เขียวหมึก" aria-label="เขียวหมึก"></button>
-              <label class="csw csw-custom" title="เลือกสีเอง (RGB)"><input type="color" id="manual-color" value="#806000" /><span>+</span></label>
+              <button class="csw active" data-hex="806000" data-name="ทอง" style="background:#806000" title="ทอง"></button>
+              <button class="csw" data-hex="1F3864" data-name="น้ำเงิน" style="background:#1F3864" title="น้ำเงิน"></button>
+              <button class="csw" data-hex="2E6B2E" data-name="เขียว" style="background:#2E6B2E" title="เขียว"></button>
+              <button class="csw" data-hex="8A1414" data-name="แดงเลือดหมู" style="background:#8A1414" title="แดงเลือดหมู"></button>
+              <button class="csw" data-hex="0F6E6E" data-name="เขียวหมึก" style="background:#0F6E6E" title="เขียวหมึก"></button>
+              <label class="csw csw-custom" title="เลือกสีเอง (RGB)"><input type="color" class="theme-input" value="#806000" /><span>+</span></label>
             </div>
           </div>
-          <button class="btn" id="manual-dl"><svg class="ic"><use href="#i-download"/></svg> <span id="dl-label">ดาวน์โหลด .docx</span></button>
+          <button class="btn dl"><svg class="ic"><use href="#i-download"/></svg> <span class="dl-label">ดาวน์โหลด .docx</span></button>
+        </div>
+      </article>
+
+      <!-- ===== Meeting Minutes ===== -->
+      <article class="card swappable" data-base="templates/Meeting_Template_base.docx">
+        <div class="thumb thumb-meeting" aria-hidden="true">
+          <div class="pg">
+            <div class="ph-title theme-c" style="text-align:center">รายงานการประชุม</div>
+            <div class="ph-l" style="width:80%;margin:2px auto"></div>
+            <div class="ph-h theme-bg" style="width:100%;margin-top:8px"></div>
+            <div class="ph-tbl2"><span></span><span></span></div>
+          </div>
+        </div>
+        <div class="card-body">
+          <span class="tag">TH Sarabun New · ประชุม</span>
+          <h2>เทมเพลตรายงานการประชุม (Meeting Minutes)</h2>
+          <p class="desc">สรุปประชุม — หัวเรื่อง · ผู้เข้าร่วม · ระเบียบวาระ · มติ · Action Items</p>
+          <ul class="feats">
+            <li><svg class="ic ic-s"><use href="#i-check"/></svg> หัวเรื่อง (โครงการ/ครั้งที่/วันเวลา/สถานที่) + ผู้บันทึก/ผู้ตรวจ</li>
+            <li><svg class="ic ic-s"><use href="#i-check"/></svg> ตารางผู้เข้าร่วม + ตารางระเบียบวาระ (วาระ/รายละเอียด/มติ)</li>
+            <li><svg class="ic ic-s"><use href="#i-check"/></svg> ตาราง Action Items (งาน/ผู้รับผิดชอบ/กำหนดเสร็จ) + เลขหน้า</li>
+          </ul>
+          <details class="guide">
+            <summary><svg class="ic ic-s"><use href="#i-list"/></svg> Style Guide — หน้าตาแต่ละส่วน</summary>
+            <div class="guide-body ex-manual">
+              <div class="g-row"><div class="g-info"><b>หัวเรื่อง</b><span>กลางหน้า ตัวหนา สีธีม</span></div><div class="g-ex"><span class="ex-topic theme-c" style="font-size:19px">รายงานการประชุมโครงการ …</span></div></div>
+              <div class="g-row"><div class="g-info"><b>หัวข้อส่วน</b><span>ผู้เข้าร่วม / ระเบียบวาระ</span></div><div class="g-ex"><span class="ex-title-x theme-c">ระเบียบวาระการประชุม</span></div></div>
+              <div class="g-row"><div class="g-info"><b>หัวตาราง</b><span>พื้นสีธีม ตัวหนาขาว</span></div><div class="g-ex"><span class="ex-thead theme-bg">หัวข้อ / วาระ</span></div></div>
+              <div class="g-row"><div class="g-info"><b>เนื้อหา</b><span>รายละเอียด / มติ</span></div><div class="g-ex"><span class="ex-content">มติที่ประชุม: รับทราบ…</span></div></div>
+            </div>
+          </details>
+          <div class="colors">
+            <span class="colors-label">เลือกสีธีมก่อนโหลด:</span>
+            <div class="csw-row">
+              <button class="csw active" data-hex="806000" data-name="ทอง" style="background:#806000" title="ทอง"></button>
+              <button class="csw" data-hex="1F3864" data-name="น้ำเงิน" style="background:#1F3864" title="น้ำเงิน"></button>
+              <button class="csw" data-hex="2E6B2E" data-name="เขียว" style="background:#2E6B2E" title="เขียว"></button>
+              <button class="csw" data-hex="8A1414" data-name="แดงเลือดหมู" style="background:#8A1414" title="แดงเลือดหมู"></button>
+              <button class="csw" data-hex="0F6E6E" data-name="เขียวหมึก" style="background:#0F6E6E" title="เขียวหมึก"></button>
+              <label class="csw csw-custom" title="เลือกสีเอง (RGB)"><input type="color" class="theme-input" value="#806000" /><span>+</span></label>
+            </div>
+          </div>
+          <button class="btn dl"><svg class="ic"><use href="#i-download"/></svg> <span class="dl-label">ดาวน์โหลด .docx</span></button>
         </div>
       </article>
 
@@ -95,86 +136,66 @@
             <li><svg class="ic ic-s"><use href="#i-check"/></svg> 7 หมวด: บทนำ · ภาพรวม · ติดตั้ง · โครงสร้าง · การใช้งาน · Deploy · Changelog</li>
             <li><svg class="ic ic-s"><use href="#i-check"/></svg> Heading style จริง + สารบัญ + เลขรูป/ตารางอัตโนมัติ</li>
           </ul>
-          <details class="guide">
-            <summary><svg class="ic ic-s"><use href="#i-list"/></svg> Style Guide — style ไหนใช้ทำอะไร (คลิกดู)</summary>
-            <div class="guide-body ex-soft">
-              <div class="g-row"><div class="g-info"><b>Title</b><span>ชื่อบนหน้าปก</span></div><div class="g-ex"><span class="ex-title">Software Documentation</span></div></div>
-              <div class="g-row"><div class="g-info"><b>Heading 1</b><span>หัวข้อใหญ่ — เข้าสารบัญระดับ 1</span></div><div class="g-ex"><span class="ex-h1">1. บทนำ</span></div></div>
-              <div class="g-row"><div class="g-info"><b>Heading 2</b><span>หัวข้อย่อย — ระดับ 2</span></div><div class="g-ex"><span class="ex-h2">1.1 สถาปัตยกรรม</span></div></div>
-              <div class="g-row"><div class="g-info"><b>Heading 3</b><span>ย่อยลงไป — ระดับ 3</span></div><div class="g-ex"><span class="ex-h3">1.1.1 รายละเอียด</span></div></div>
-              <div class="g-row"><div class="g-info"><b>Normal</b><span>เนื้อหาปกติ</span></div><div class="g-ex"><span class="ex-normal">เนื้อหาของเอกสารพิมพ์ด้วย style นี้…</span></div></div>
-            </div>
-          </details>
           <a class="btn" href="templates/Software_Doc_Template.docx" download><svg class="ic"><use href="#i-download"/></svg> ดาวน์โหลด .docx</a>
         </div>
       </article>
     </div>
 
-    <p class="foot">เพิ่มเทมเพลตใหม่ได้เรื่อยๆ — วางไฟล์ .docx ใน <code>templates/</code> แล้วเพิ่มการ์ดในหน้านี้</p>
+    <p class="foot">เพิ่มเทมเพลตใหม่ได้เรื่อยๆ — วางไฟล์ <code>*_base.docx</code> ใน <code>templates/</code> แล้วเพิ่มการ์ด <code>swappable</code> ในหน้านี้</p>
   </main>
 
   <script src="vendor/jszip.min.js"></script>
   <script>
-    let currentHex = '806000';   // สีธีมปัจจุบัน (6 หลัก ไม่มี #)
+    document.querySelectorAll('.card.swappable').forEach((card) => {
+      const base = card.dataset.base;
+      let hex = '806000';
 
-    function recolorCard(hex, name) {
-      const h = '#' + hex;
-      const tag = document.getElementById('manual-tag');
-      tag.textContent = 'TH Sarabun New · โทน' + (name || 'ที่เลือก');
-      tag.style.color = h; tag.style.background = h + '1f';
-      const dl = document.getElementById('manual-dl');
-      dl.style.background = 'linear-gradient(135deg,' + h + ',' + h + 'cc)';
-      const thumb = document.querySelector('.thumb-manual');
-      if (thumb) {
-        thumb.style.background = 'linear-gradient(135deg,' + h + '14,' + h + '2b)';
-        thumb.querySelectorAll('.ph-h.gold').forEach((e) => { e.style.background = h; });
-        const t = thumb.querySelector('.ph-title'); if (t) t.style.color = h;
-      }
-      document.querySelectorAll('.ex-manual .ex-docheader, .ex-manual .ex-title-x, .ex-manual .ex-topic')
-        .forEach((e) => { e.style.color = h; });
-    }
+      const recolor = (h) => {
+        const c = '#' + h;
+        const tag = card.querySelector('.tag'); if (tag) { tag.style.color = c; tag.style.background = c + '1f'; }
+        const dl = card.querySelector('.dl'); if (dl) dl.style.background = 'linear-gradient(135deg,' + c + ',' + c + 'cc)';
+        const thumb = card.querySelector('.thumb'); if (thumb) thumb.style.background = 'linear-gradient(135deg,' + c + '14,' + c + '2b)';
+        card.querySelectorAll('.theme-c').forEach((e) => { e.style.color = c; });
+        card.querySelectorAll('.theme-bg').forEach((e) => { e.style.background = c; });
+      };
 
-    // preset swatches
-    document.querySelectorAll('.colors .csw[data-hex]').forEach((b) => {
-      b.addEventListener('click', () => {
-        document.querySelectorAll('.colors .csw').forEach((x) => x.classList.remove('active'));
-        b.classList.add('active');
-        currentHex = b.dataset.hex;
-        document.getElementById('manual-color').value = '#' + currentHex;
-        recolorCard(currentHex, b.dataset.name);
+      card.querySelectorAll('.csw[data-hex]').forEach((b) => {
+        b.addEventListener('click', () => {
+          card.querySelectorAll('.csw').forEach((x) => x.classList.remove('active'));
+          b.classList.add('active'); hex = b.dataset.hex;
+          const inp = card.querySelector('.theme-input'); if (inp) inp.value = '#' + hex;
+          recolor(hex);
+        });
       });
-    });
 
-    // custom color (RGB)
-    document.getElementById('manual-color').addEventListener('input', (e) => {
-      document.querySelectorAll('.colors .csw').forEach((x) => x.classList.remove('active'));
-      currentHex = e.target.value.replace('#', '').toUpperCase();
-      recolorCard(currentHex, 'ที่เลือก');
-    });
+      const inp = card.querySelector('.theme-input');
+      if (inp) inp.addEventListener('input', (e) => {
+        card.querySelectorAll('.csw').forEach((x) => x.classList.remove('active'));
+        hex = e.target.value.replace('#', '').toUpperCase(); recolor(hex);
+      });
 
-    // download — สลับสีในไฟล์ต้นแบบ (ฝั่ง browser)
-    document.getElementById('manual-dl').addEventListener('click', async () => {
-      const btn = document.getElementById('manual-dl');
-      const label = document.getElementById('dl-label');
-      const orig = label.textContent;
-      btn.disabled = true; label.textContent = 'กำลังสร้าง…';
-      try {
-        const buf = await (await fetch('templates/Manual_Template_base.docx')).arrayBuffer();
-        const zip = await JSZip.loadAsync(buf);
-        const hex = currentHex.toUpperCase();
-        for (const p of ['word/styles.xml', 'word/document.xml']) {
-          const xml = (await zip.file(p).async('string')).split('806000').join(hex);
-          zip.file(p, xml);
-        }
-        const blob = await zip.generateAsync({ type: 'blob', mimeType: 'application/vnd.openxmlformats-officedocument.wordprocessingml.document' });
-        const a = document.createElement('a');
-        a.href = URL.createObjectURL(blob); a.download = 'Manual_Template_' + hex + '.docx'; a.click();
-        setTimeout(() => URL.revokeObjectURL(a.href), 1000);
-      } catch (err) {
-        alert('สร้างไฟล์ไม่สำเร็จ: ' + err.message + '\n(ต้องเปิดผ่าน server เช่น http://localhost:5176 ไม่ใช่เปิดไฟล์ตรงๆ)');
-      } finally {
-        btn.disabled = false; label.textContent = orig;
-      }
+      const dl = card.querySelector('.dl');
+      if (dl) dl.addEventListener('click', async () => {
+        const label = dl.querySelector('.dl-label'); const orig = label ? label.textContent : '';
+        dl.disabled = true; if (label) label.textContent = 'กำลังสร้าง…';
+        try {
+          const buf = await (await fetch(base)).arrayBuffer();
+          const zip = await JSZip.loadAsync(buf);
+          const H = hex.toUpperCase();
+          for (const p of ['word/styles.xml', 'word/document.xml']) {
+            const f = zip.file(p); if (!f) continue;
+            zip.file(p, (await f.async('string')).split('806000').join(H));
+          }
+          const blob = await zip.generateAsync({ type: 'blob', mimeType: 'application/vnd.openxmlformats-officedocument.wordprocessingml.document' });
+          const a = document.createElement('a'); a.href = URL.createObjectURL(blob);
+          a.download = base.split('/').pop().replace('_base.docx', '') + '_' + H + '.docx'; a.click();
+          setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+        } catch (err) {
+          alert('สร้างไฟล์ไม่สำเร็จ: ' + err.message + '\n(ต้องเปิดผ่าน server/https ไม่ใช่เปิดไฟล์ตรงๆ)');
+        } finally { dl.disabled = false; if (label) label.textContent = orig; }
+      });
+
+      recolor(hex);   // ลงสีเริ่มต้น (ทอง)
     });
   </script>
 </body>

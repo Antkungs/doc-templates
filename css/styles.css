@@ -94,3 +94,10 @@ code{background:#00000010;padding:1px 6px;border-radius:5px;font-size:.9em;}
 .csw-custom input[type=color]{position:absolute;inset:-4px;opacity:0;cursor:pointer;width:130%;height:130%;}
 .csw-custom span{text-shadow:0 0 3px #0009;pointer-events:none;}
 #manual-dl{border:none;cursor:pointer;}
+
+/* ---- meeting thumbnail + defaults ---- */
+.thumb-meeting{background:linear-gradient(135deg,#fff7e6,#f3e6c8);}
+.ph-h.theme-bg{background:#806000;}
+.ph-tbl2{display:grid;grid-template-columns:1fr 1.6fr;gap:3px;margin-top:6px;}
+.ph-tbl2 span{height:22px;border:1px solid #d5d8de;border-radius:2px;background:#fff;}
+.ex-thead{color:#fff;font-weight:700;font-size:14px;padding:3px 12px;border-radius:4px;display:inline-block;background:#806000;}
